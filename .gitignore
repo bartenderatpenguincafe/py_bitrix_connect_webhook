@@ -1,0 +1,2 @@
+resources/*.json
+!resources/bitrix.example.json
